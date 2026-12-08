@@ -1,0 +1,2 @@
+# Fittocks Stud Manager V10 test
+Upload the contents of this folder to the root of a GitHub repository. Enable Pages from main / root. Open the HTTPS Pages URL in iPhone Safari, Share > Add to Home Screen. Launch online first, then test offline. Use fictional data only until validated. Export backups regularly; browser storage is not guaranteed and is separate for different origins or installations. Never commit horse records or backups. This build retains V9 localStorage and does not implement push notifications, bulk updates or automatic backups.
