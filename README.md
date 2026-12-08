@@ -1,2 +1,5 @@
 # Fittocks Stud V13 cloud sync pilot
 Upload all files to the existing repository root, including push/. Keep V12 backup. Sign in online using your existing Supabase account. Sync now after saving and before switching devices. Horse records only are synced; reminder preferences remain local. Conflicts stop sync; export backups and resolve manually. Local records are not encrypted; use only trusted locked devices. Offline use requires an already open signed-in page. Do not enter real records until login, anonymous denial, sync and offline tests pass. OneSignal configuration unchanged; horse-specific scheduled remote reminders not implemented. Never upload backups or secret keys.
+
+
+V13.2: conflicts offer whole-copy or per-horse selection, not field-level merging. Export both versions before applying. Combined backup restores local horses through normal restore; cloud copy is retained in conflictCloud for manual recovery. Resolution checks cloud revision and saves a local recovery snapshot. Test with dummy records before live use.
