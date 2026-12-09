@@ -3,3 +3,5 @@ Upload all files to the existing repository root, including push/. Keep V12 back
 
 
 V13.2: conflicts offer whole-copy or per-horse selection, not field-level merging. Export both versions before applying. Combined backup restores local horses through normal restore; cloud copy is retained in conflictCloud for manual recovery. Resolution checks cloud revision and saves a local recovery snapshot. Test with dummy records before live use.
+
+V13.3: readable changed-field comparisons, key-order-independent equality, network and saved-change indicators, last successful sync time, pending-change sign-out warning. Whole-horse choices only; no automatic field merging. Network indicator is not proof of cloud connectivity. Existing storage keys and database configuration retained. Test on dummy records.
